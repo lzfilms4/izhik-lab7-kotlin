@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Lab 7 Menu</string>
+    <string name="main_title">Лабораторная работа №7</string>
+    <string name="main_description">Используйте меню в ActionBar и кнопку ниже для вызова PopupMenu.</string>
+    <string name="show_popup_menu">Показать всплывающее меню</string>
+    <string name="default_result">Здесь будет отображаться результат выбора пункта меню.</string>
+
+    <string name="action_settings">Settings</string>
+    <string name="action_java">Java</string>
+    <string name="action_kotlin">Kotlin</string>
+    <string name="action_python">Python</string>
+
+    <string name="message_settings">Вы выбрали пункт Settings.</string>
+    <string name="message_java">Вы выбрали Java!</string>
+    <string name="message_kotlin">Вы выбрали Kotlin!</string>
+    <string name="message_python">Вы выбрали Python!</string>
+
+    <string name="popup_item_1">Popup menu item 1</string>
+    <string name="popup_item_2">Popup menu item 2</string>
+    <string name="popup_item_3">Popup menu item 3</string>
+    <string name="message_popup_1">Вы выбрали PopupMenu 1.</string>
+    <string name="message_popup_2">Вы выбрали PopupMenu 2.</string>
+    <string name="message_popup_3">Вы выбрали PopupMenu 3.</string>
+</resources>

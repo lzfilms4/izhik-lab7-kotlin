@@ -1,0 +1,10 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.Izhikkotlinlab7" parent="Theme.Material3.DayNight">
+        <item name="colorPrimary">@color/green_primary_dark</item>
+        <item name="colorOnPrimary">@color/green_on_primary_dark</item>
+        <item name="colorSecondary">@color/green_secondary_dark</item>
+        <item name="android:colorBackground">@color/green_background_dark</item>
+        <item name="colorSurface">@color/green_surface_dark</item>
+    </style>
+</resources>
